@@ -25,12 +25,12 @@
     "@actions/exec": "3.0.0",
     "@jest/test-result": "30.5.2",
     "@tangro/tangro-github-toolkit": "2.0.0",
-    "@vercel/ncc": "0.45.0"
+    "@vercel/ncc": "0.45.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "ejs": "7.0.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "7.0.2"
   }
 }
